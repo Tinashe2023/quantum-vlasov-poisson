@@ -1,0 +1,64 @@
+CELL19 — CONTROLLED LINEAR-REGIME VALIDATION
+=================================================================
+Total runs: 270
+Linear threshold: 0.15
+Velocity resolutions: [64, 128, 256]
+Internal time steps: [0.04, 0.02, 0.01]
+Initial amplitudes: [0.001, 0.0025, 0.005]
+dt_gamma factors: [0.1, 0.2]
+
+VALIDATION CHECKS
+all_runs_completed: True
+all_initial_distributions_positive: True
+no_accepted_state_exceeded_threshold: True
+all_mass_drifts_finite: True
+all_energy_drifts_finite: True
+time_convergence_data_available: True
+velocity_convergence_data_available: True
+no_nonfinite_trajectory_values: True
+no_accepted_state_above_threshold: True
+
+THRESHOLD STATISTICS
+Runs stopped at threshold: 18
+Maximum accepted perturbation: 1.40955527e-01
+Maximum attempted overshoot: 1.52785411e-01
+
+CONSERVATION
+Maximum relative mass drift: 9.89505901e-16
+Maximum scaled momentum drift: 2.33975853e-13
+Maximum relative energy drift: 2.15437854e-08
+
+POSITIVITY
+Maximum negative-cell fraction: 0.00000000e+00
+Minimum distribution value: -5.35707004e-15
+
+RESOLUTION SUMMARY
+ Nv distribution  runs  threshold_stops  mean_completed_macro_steps  maximum_mode_error  maximum_mass_drift  maximum_energy_drift  maximum_negative_fraction  maximum_edge_mass_fraction
+ 64   Maxwellian    36                0                    4.000000            0.000162        9.895059e-16          2.154379e-08                        0.0                4.013636e-09
+ 64     Two-beam    54                6                    3.722222            0.000328        7.067899e-16          1.864779e-08                        0.0                8.524035e-15
+128   Maxwellian    36                0                    4.000000            0.000162        8.481479e-16          2.154359e-08                        0.0                1.521920e-09
+128     Two-beam    54                6                    3.722222            0.000328        9.895059e-16          1.864778e-08                        0.0                2.040609e-15
+256   Maxwellian    36                0                    4.000000            0.000162        4.240740e-16          2.154342e-08                        0.0                6.633235e-10
+256     Two-beam    54                6                    3.722222            0.000328        7.067899e-16          1.864779e-08                        0.0                7.038224e-16
+
+AMPLITUDE SUMMARY
+ amplitude distribution  runs  threshold_stops  maximum_final_perturbation  maximum_mode_error
+    0.0010   Maxwellian    36                0                    0.013285            0.000150
+    0.0010     Two-beam    54                0                    0.056384            0.000308
+    0.0025   Maxwellian    36                0                    0.033213            0.000152
+    0.0025     Two-beam    54                0                    0.140956            0.000328
+    0.0050   Maxwellian    36                0                    0.066426            0.000162
+    0.0050     Two-beam    54               18                    0.149536            0.000319
+
+TIME-STEP CONVERGENCE
+max_internal_dt
+0.02    0.000022
+0.04    0.000106
+
+VELOCITY-RESOLUTION CONVERGENCE
+Nv
+64     3.510322e-12
+128    1.678913e-12
+
+Interpretation note: threshold-limited runs terminate at the last accepted state. They are not extrapolated beyond the linear-regime boundary.
+The 256-point velocity grid is the numerical reference for the resolution comparison, not an assumed exact solution.

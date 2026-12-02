@@ -1,0 +1,63 @@
+CELL20 — PHYSICAL-RHS HHL / VQLS / STRUCTURED-LCU BENCHMARK
+============================================================================
+Nv: 64
+Amplitude: 0.005
+dt gamma reference: 0.1
+Maximum internal dt: 0.01
+VQLS ansatz layers: 2
+VQLS maximum iterations per restart: 180
+VQLS restarts: 2
+
+PHYSICAL SNAPSHOTS
+Selected snapshots: 12
+Successfully benchmarked: 12
+
+VALIDATION
+all_three_methods_present: True
+all_selected_snapshots_benchmarked: True
+finite_fidelities: True
+fidelities_in_unit_interval: True
+finite_residuals: True
+matrix_reconstruction_valid: True
+LCU_reconstruction_valid: True
+HHL_hermiticity_valid: True
+postselection_probabilities_valid: True
+finite_solution_vectors: True
+
+SOLVER SUMMARY
+
+Ideal spectral HHL
+  Mean fidelity: 1.0000000000
+  Minimum fidelity: 1.0000000000
+  Mean orthogonal residual: 1.73107200e-15
+  Maximum orthogonal residual: 2.23732500e-15
+  Mean global cost: 1.57281595e-16
+  Mean ideal success probability: 3.05985508e-01
+
+Structured LCU ideal inverse
+  Mean fidelity: 1.0000000000
+  Minimum fidelity: 1.0000000000
+  Mean orthogonal residual: 1.55064087e-15
+  Maximum orthogonal residual: 1.71918642e-15
+  Mean global cost: 1.75785312e-16
+  Mean ideal success probability: 3.05985508e-01
+
+VQLS
+  Mean fidelity: 0.7668802803
+  Minimum fidelity: 0.6083997800
+  Mean orthogonal residual: 4.51915376e-01
+  Maximum orthogonal residual: 5.93999363e-01
+  Mean global cost: 2.10345092e-01
+  Mean optimizer iterations: 204.42
+
+INTERPRETATION LIMITATIONS
+- HHL is an ideal spectral Hermitian-dilation simulation, not a compiled QPE circuit.
+- Structured LCU is an ideal spectral inverse using the I+D+R normalization, not a compiled SELECT/PREPARE circuit.
+- VQLS is an ideal statevector variational optimization.
+- VQLS state-preparation cost for the physical RHS is excluded.
+- LCU logical-qubit count is an analytical encoding proxy; it is not a complete circuit resource estimate.
+- All methods receive the same normalized physical Fourier RHS.
+- State fidelity compares normalized solution states; physical solution amplitudes are recorded separately through the RHS norm and must not be inferred from state fidelity.
+- The physical RHS is the Fourier-mode state at the selected Cell19 snapshot. The linear solve represents one implicit-Euler update from that state.
+
+Total Cell20 runtime: 92.66 seconds

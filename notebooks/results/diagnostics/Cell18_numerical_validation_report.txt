@@ -1,0 +1,44 @@
+CELL18 — NUMERICAL VALIDATION REPORT
+============================================================
+Scenarios: 180
+Evolution records: 900
+Conservation records: 900
+Conditioning records: 900
+
+MAXIMUM ERRORS
+------------------------------------------------------------
+maximum_mode_error: 1.66751177e-02
+maximum_field_error: 2.20456180e-03
+maximum_relative_mass_drift: 8.48147917e-16
+maximum_scaled_momentum_drift: 4.03816495e-06
+maximum_relative_energy_drift: 1.14448339e-06
+maximum_negative_fraction: 1.56250000e-01
+
+MEDIAN ERRORS BY INTERNAL STEP
+------------------------------------------------------------
+h_max=0.020 | median mode error=3.338301e-04 | median energy drift=5.975386e-09 | median mass drift=1.413580e-16
+h_max=0.040 | median mode error=3.486172e-04 | median energy drift=1.935425e-08 | median mass drift=1.413580e-16
+h_max=0.080 | median mode error=7.462761e-04 | median energy drift=6.722603e-08 | median mass drift=1.413580e-16
+
+NEGATIVITY
+------------------------------------------------------------
+Scenarios with negative values below tolerance: 42
+Scenarios with final minimum f < -1e-10: 36
+
+VELOCITY RESOLUTION
+------------------------------------------------------------
+Nv=32: median negative fraction=9.375000e-02, median energy drift=3.822487e-08
+Nv=64: median negative fraction=0.000000e+00, median energy drift=1.370276e-08
+Nv=128: median negative fraction=0.000000e+00, median energy drift=1.370276e-08
+
+INTERPRETATION NOTES
+------------------------------------------------------------
+1. The three internal-step settings use identical macro observation times.
+2. The linear reference uses the matched Fourier-space linearized operator.
+3. Mass, momentum and energy diagnostics are computed from the numerical distribution.
+4. Small negative values must be interpreted alongside velocity resolution and time-step convergence.
+5. The RHS conditioning metrics are diagnostics, not quantum resource estimates.
+6. Total energy is kinetic energy plus electric-field energy.
+7. The finite periodic velocity domain can affect moment conservation if distribution tails reach its boundaries.
+
+Elapsed time: 31.75 seconds

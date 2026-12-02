@@ -1,0 +1,50 @@
+CELL 16 — PHYSICALLY GENERATED RHS EVOLUTION AUDIT
+============================================================================
+
+Velocity domain: [-6.0, 6.0]
+k: 0.5
+Spatial grid: 256
+Initial parameter modulation amplitude: 0.02
+Reference two-beam growth rate: 2.048788302354e-01
+Velocity resolutions: [32, 64, 128]
+Time-step gamma factors: [0.05, 0.1, 0.2]
+Maximum steps: 12
+Solution-tail epsilon: 0.1
+
+PHYSICAL INITIAL CONDITIONS
+----------------------------------------------------------------------------
+Maxwellian cases: density, bulk flow, thermal width, combined.
+Two-beam cases: density, bulk flow, thermal width,
+beam separation, population imbalance, combined.
+Local distributions are constructed as positive functions
+before extracting their positive-k Fourier coefficients.
+
+EVOLUTION
+----------------------------------------------------------------------------
+The Fourier perturbations are evolved with the linearized
+Vlasov-Poisson operator and implicit Euler.
+The RHS at each step is the previous step's computed state.
+Evolution stops if the perturbation norm reaches 10% of
+the equilibrium norm, to limit departure from linear response.
+
+VALIDATION
+----------------------------------------------------------------------------
+Minimum sampled distribution value: 1.377940977887e-15
+Minimum equilibrium quadrature integral: 9.999999971844e-01
+Maximum equilibrium quadrature integral: 1.000000000000e+00
+Maximum initial relative RHS amplitude: 2.825044722877e-02
+Maximum effective/worst-case condition ratio: 1.000000000000
+Maximum discarded solution-tail energy: 9.977200359965e-03
+
+INTERPRETATION LIMITATIONS
+----------------------------------------------------------------------------
+1. Initial distributions are positive local-equilibrium modulations.
+2. Their extracted Fourier coefficients contain finite-amplitude
+   corrections, not only infinitesimal parameter derivatives.
+3. Subsequent time evolution is linearized, not nonlinear Vlasov-Poisson.
+4. Implicit Euler introduces time-discretization effects.
+5. The analysis is for one spatial Fourier mode and a finite velocity grid.
+6. No quantum state-preparation circuit is synthesized.
+7. No HHL, VQLS, LCU or QSVT resource or speedup claim is made.
+
+STATUS: CELL 16 COMPLETED

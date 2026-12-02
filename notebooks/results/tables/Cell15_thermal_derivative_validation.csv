@@ -1,0 +1,7 @@
+distribution,Nv,parameter,finite_difference_step,relative_derivative_error
+Maxwellian,32,thermal_width_theta,1e-05,1.2765253833434694e-10
+Two-beam,32,beam_width_sigma,1e-05,5.08932512823872e-10
+Maxwellian,64,thermal_width_theta,1e-05,1.2574166116156054e-10
+Two-beam,64,beam_width_sigma,1e-05,5.133978118068117e-10
+Maxwellian,128,thermal_width_theta,1e-05,1.283700375081667e-10
+Two-beam,128,beam_width_sigma,1e-05,5.12645153338506e-10

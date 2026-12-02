@@ -1,0 +1,45 @@
+CELL 17 — NONLINEAR vs LINEARIZED VLASOV–POISSON VALIDATION
+====================================================================
+
+Scenarios completed: 288
+Evolution records: 2526
+Velocity grids: [32, 64, 128]
+Spatial grid: NX=128
+Modulation amplitudes: [0.005, 0.01, 0.02, 0.04]
+Time-step gamma factors: [0.05, 0.1, 0.2]
+Maximum macro steps: 8
+Maximum internal split step: 0.08
+
+NUMERICAL SUMMARY
+--------------------------------------------------------------------
+Initial distribution positivity passed: True
+Scenarios with final f < -1e-10: 86
+Maximum fundamental-mode relative error: 6.43774778e-02
+Maximum electric-field relative error: 1.52062293e-01
+Maximum second-harmonic ratio: 1.35429688e-01
+Maximum third-harmonic ratio: 3.74998733e-02
+Minimum effective/worst-case condition ratio: 0.38030426
+Maximum discarded solution-tail fraction: 9.99042022e-03
+Maximum linear eigenvector condition number: 1.92982822e+01
+
+INTERPRETATION NOTES
+--------------------------------------------------------------------
+1. The nonlinear solver uses Fourier pseudospectral Strang splitting.
+2. The linear reference uses the matched semi-discrete linearized operator.
+3. Nonlinear-vs-linear differences include splitting and spectral discretization error.
+4. Higher spatial harmonics provide a direct indicator of nonlinear mode coupling.
+5. Effective condition numbers are computed from the Cell16 implicit-Euler matrix.
+6. A lower effective condition number is RHS-dependent and is not a quantum speedup.
+7. Negative values after evolution are recorded as a spectral numerical diagnostic.
+8. The linear reference uses an eigendecomposition; inspect its condition number.
+9. These results do not establish a fully nonlinear quantum algorithm.
+
+Elapsed wall time: 37.84 seconds
+
+OUTPUT FILES
+--------------------------------------------------------------------
+C:\Users\TinasheHando\Desktop\2026 Research\quantum-vlasov-poisson\notebooks\results\tables\Cell17_nonlinear_linear_comparison.csv
+C:\Users\TinasheHando\Desktop\2026 Research\quantum-vlasov-poisson\notebooks\results\tables\Cell17_nonlinear_conditioning_evolution.csv
+C:\Users\TinasheHando\Desktop\2026 Research\quantum-vlasov-poisson\notebooks\results\tables\Cell17_nonlinear_harmonic_coupling.csv
+C:\Users\TinasheHando\Desktop\2026 Research\quantum-vlasov-poisson\notebooks\results\tables\Cell17_nonlinear_validation_summary.csv
+C:\Users\TinasheHando\Desktop\2026 Research\quantum-vlasov-poisson\notebooks\results\tables\Cell17_nonlinear_group_summary.csv
